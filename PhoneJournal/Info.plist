@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Microphone permission: iOS shows this string when requesting access -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>ThoughtDrop needs microphone access to record your voice journal entries.</string>
+
+    <!-- Speech recognition permission -->
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>ThoughtDrop uses speech recognition to transcribe your recordings into text.</string>
+
+    <!-- Deep link URL scheme for widget -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>phonejournal</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>
