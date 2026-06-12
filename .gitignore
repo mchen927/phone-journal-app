@@ -33,6 +33,9 @@ mcps/
 agent-tools/
 terminals/
 
+# Notes (local learning docs, not needed in repo)
+notes/
+
 # Swift Package Manager
 .build/
 Packages/
